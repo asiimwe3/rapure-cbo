@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DERYCODE RA-PURE · CBO Management System</title>
+<meta name="theme-color" content="#12352a">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  :root{--green:#1f7a4d;--green-2:#2ea85c;--ink:#1c2420;--charcoal:#141a17;--line:#e2e8e4;--soft:#f6f9f7}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--soft)}
+  header{background:linear-gradient(160deg,var(--charcoal),#1d3b2d);color:#fff;padding:26px 22px 34px}
+  .wrap{max-width:960px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#9fd7b6}
+  .mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(150deg,var(--green-2),var(--green));display:grid;place-items:center;font-weight:700;color:#06210f;letter-spacing:0}
+  h1{font-size:30px;line-height:1.15;margin:22px 0 10px;font-weight:650}
+  .tag{color:#c9e3d4;max-width:56ch;margin:0}
+  main{max-width:960px;margin:-18px auto 60px;padding:0 22px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 10px 30px rgba(16,32,24,.06)}
+  h2{font-size:16px;margin:0 0 12px;letter-spacing:.02em;text-transform:uppercase;color:#4a5b52}
+  .stage{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);align-items:baseline}
+  .stage:last-child{border-bottom:0}
+  .n{width:26px;color:#8a9a91;font-variant-numeric:tabular-nums;font-size:13px}
+  .done{color:var(--green);font-weight:600}
+  .now{color:#b4761a;font-weight:600}
+  .later{color:#8a9a91}
+  .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:14px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px}
+  .stat span{display:block;font-size:12px;color:#6b7a72;text-transform:uppercase;letter-spacing:.08em}
+  .stat strong{font-size:22px;font-variant-numeric:tabular-nums}
+  footer{max-width:960px;margin:0 auto;padding:0 22px 40px;color:#6b7a72;font-size:12px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><span class="mark">RP</span> DeryCode Technology</div>
+  <h1>DERYCODE RA-PURE</h1>
+  <p class="tag">Empowering communities through sustainable agriculture and renewable energy. A CBO management system for membership, farmers, projects, grants, finance, monitoring and governance.</p>
+</div></header>
+<main>
+  <div class="card">
+    <h2>Build status · Stage 1 of 10</h2>
+    <div class="stage"><span class="n">01</span><div><strong class="done">Foundation and database</strong><div style="color:#6b7a72;font-size:13px">39 tables, row level security, 14 roles, demonstration data</div></div></div>
+    <div class="stage"><span class="n">02</span><div><strong class="now">Authentication, organisation and permissions</strong><div style="color:#6b7a72;font-size:13px">Next: sign-in, organisation profile, role enforcement in the interface</div></div></div>
+    <div class="stage"><span class="n">03</span><strong class="later">Membership, farmers and beneficiaries</strong></div>
+    <div class="stage"><span class="n">04</span><strong class="later">Agriculture and renewable energy</strong></div>
+    <div class="stage"><span class="n">05</span><strong class="later">Projects, donors and grants</strong></div>
+    <div class="stage"><span class="n">06</span><strong class="later">Financial management</strong></div>
+    <div class="stage"><span class="n">07</span><strong class="later">Training, meetings and human resources</strong></div>
+    <div class="stage"><span class="n">08</span><strong class="later">Monitoring, evaluation and reports</strong></div>
+    <div class="stage"><span class="n">09</span><strong class="later">Offline field operations and sync</strong></div>
+    <div class="stage"><span class="n">10</span><strong class="later">Security testing, deployment, manuals</strong></div>
+  </div>
+  <div class="grid">
+    <div class="stat"><span>Tables</span><strong>39</strong></div>
+    <div class="stat"><span>Roles</span><strong>14</strong></div>
+    <div class="stat"><span>Demo members</span><strong>50</strong></div>
+    <div class="stat"><span>Demo beneficiaries</span><strong>100</strong></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h2>What this page is</h2>
+    <p style="margin:0;color:#4a5b52;font-size:14px">The live status of the build. The application screens open at Stage 2 once authentication and the organisation profile are in place. No module is listed here as working until it actually works.</p>
+  </div>
+</main>
+<footer>DERYCODE TECHNOLOGY · RA-PURE · Demonstration data is fictional and clearly labelled.</footer>
+<script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}</script>
+</body>
+</html>
