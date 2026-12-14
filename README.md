@@ -11,7 +11,7 @@ sql/001_schema.sql   39 tables, foreign keys, indexes, updated_at triggers
 sql/002_rls.sql      row level security: every tenant table isolated by org_id
 sql/003_roles.sql    14 roles, permissions, role-permission matrix
 sql/004_demo.sql     demonstration data, every row prefixed DEMO
-app/                 PWA shell (landing, manifest, service worker)
+docs/                PWA console (dashboard, modules, manifest, service worker)
 ```
 
 ## Run the database
